@@ -1,3 +1,4 @@
+/// <reference types="react" />
 import { ProjectState } from "../../types";
 interface Props {
     data: {
